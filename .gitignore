@@ -1,0 +1,13 @@
+# Build artifacts
+*.o
+conv_spatial
+
+# Python virtualenv
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Large data / outputs
+*.txt
+*.png
